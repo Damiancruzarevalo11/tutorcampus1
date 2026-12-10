@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TutorCampus | Reservar tutoría</title>
+  <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo">Tutor<span>Campus</span></a>
+
+      <nav class="header-nav" aria-label="Navegación principal">
+        <details class="dropdown">
+          <summary class="dropdown-trigger">Opciones</summary>
+          <ul class="dropdown-menu">
+            <li><a href="index.html" aria-current="page">Reservar</a></li>
+            <li><a href="mis-reservas.html">Mis reservas</a></li>
+            <li><a href="ayuda.html">Ayuda</a></li>
+          </ul>
+        </details>
+
+        <details class="dropdown">
+          <summary class="dropdown-trigger">Mi perfil</summary>
+          <ul class="dropdown-menu">
+            <li><a href="#">Mis datos</a></li>
+            <li><a href="#">Configuración</a></li>
+            <li><a href="#">Cerrar sesión</a></li>
+          </ul>
+        </details>
+      </nav>
+    </div>
+  </header>
+
+  <main class="site-main container">
+    <!-- Bloque superior -->
+    <section class="page-hero">
+      <h1>Reserva tu próxima tutoría</h1>
+      <p class="page-subtitle">
+        Elige un curso, selecciona el horario disponible y confirma tu sesión con un tutor académico.
+      </p>
+    </section>
+
+    <!-- Distribución 2 columnas en PC / 1 columna en móvil -->
+    <div class="layout-two-columns">
+      <!-- Tarjeta blanca ancha (izquierda) -->
+      <section class="card card-light" aria-labelledby="titulo-disponibles">
+        <div class="card-header">
+          <h2 id="titulo-disponibles">Sesiones disponibles hoy</h2>
+          <span class="badge">3 horarios</span>
+        </div>
+
+        <div class="session-list">
+          <article class="session-item">
+            <div class="session-info">
+              <h3>Base de Datos</h3>
+              <p class="session-meta">Tutor: Prof. Carlos Mendoza · Hoy, 16:00 – 17:00</p>
+              <p class="session-desc">Modelado entidad-relación, normalización y consultas SQL.</p>
+            </div>
+            <button type="button" class="btn btn-primary">Reservar</button>
+          </article>
+
+          <article class="session-item">
+            <div class="session-info">
+              <h3>Matemática Computacional</h3>
+              <p class="session-meta">Tutora: Ing. Valeria Paredes · Hoy, 18:00 – 19:00</p>
+              <p class="session-desc">Teoría de grafos, recurrencias y lógica proposicional.</p>
+            </div>
+            <button type="button" class="btn btn-primary">Reservar</button>
+          </article>
+
+          <article class="session-item">
+            <div class="session-info">
+              <h3>Algoritmos y Estructuras de Datos</h3>
+              <p class="session-meta">Tutor: Luis Fernando Ruiz · Mañana, 10:00 – 11:00</p>
+              <p class="session-desc">Árboles binarios, complejidad algorítmica y recursividad.</p>
+            </div>
+            <button type="button" class="btn btn-primary">Reservar</button>
+          </article>
+        </div>
+      </section>
+
+      <!-- Tarjeta oscura fija (derecha) -->
+      <aside class="card card-dark sticky-panel" aria-labelledby="titulo-resumen">
+        <h2 id="titulo-resumen">Resumen rápido</h2>
+        <p class="muted-on-dark">
+          Tienes acceso a tutorías individuales o grupales de 60 minutos en modalidad presencial o virtual.
+        </p>
+
+        <dl class="summary-stats">
+          <div class="stat-row">
+            <dt>Reservas activas</dt>
+            <dd>2 sesiones</dd>
+          </div>
+          <div class="stat-row">
+            <dt>Próxima tutoría</dt>
+            <dd>Vie 11 · 15:00</dd>
+          </div>
+          <div class="stat-row">
+            <dt>Modalidad preferida</dt>
+            <dd>Virtual (Zoom)</dd>
+          </div>
+        </dl>
+
+        <a href="mis-reservas.html" class="btn btn-primary btn-full">Ver mis reservas</a>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 TutorCampus. Plataforma de tutorías universitarias.</p>
+    </div>
+  </footer>
+</body>
+</html>
